@@ -1,65 +1,73 @@
 ![Motion Alpha](docs/motion-alpha.svg)
 
-**Dua skill Codex untuk menyunting video narator vertikal.** Paper News menjelaskan ide lewat benda dan tekstur cetak. Cinematic Documentary mengarahkan perhatian lewat cahaya, tipografi dan ritme potongan gambar.
+**Two Codex skills for editing narrated vertical videos.** Paper News uses cutouts, print textures, and animated charts to explain an idea. Cinematic Documentary uses lighting, typography, and the timing of each cut to guide the viewer’s attention.
 
-## Satu cerita, dua gaya
+## One story, two styles
 
-> Tiga loket, masih antre? Cuma satu yang buka.
+> Three booths. Why the wait? Only one is open.
 
 | [Paper News](skills/motion-papernews/SKILL.md) | [Cinematic Documentary](skills/motion-cinematic-documentary/SKILL.md) |
 | :---: | :---: |
-| ![Tiga karcis terbentang. Dua dicap tutup, satu buka.](skills/motion-papernews/references/preview.gif) | ![Dua tirai loket turun. Kamera mendekati loket tengah yang tetap menyala.](skills/motion-cinematic-documentary/references/preview.gif) |
-| Karcis menyebar. Stempel memberi jawaban. | Tirai turun. Cahaya menuntun mata ke loket yang buka. |
+| ![Three tickets fan out. Two get a CLOSED stamp and one gets an OPEN stamp.](skills/motion-papernews/references/preview.gif) | ![Two shutters close as the camera moves toward the illuminated center booth.](skills/motion-cinematic-documentary/references/preview.gif) |
+| The tickets spread out. The stamps reveal the answer. | The shutters drop. The light draws your eye to the open booth. |
 
-Dua studi gerak tanpa audio ini menggunakan cerita fiktif. Kode pembuatnya ada di [examples/preview.py](examples/preview.py).
+Both silent demos tell the same fictional story. See [the Python script](examples/preview.py) to explore how each animation works.
 
-## Pasang
+## Installation
 
-Unduh ZIP repo ini dan ekstrak. Salin satu atau kedua folder di dalam `skills/` ke `.agents/skills/` di proyek yang akan kamu sunting. Pertahankan isi setiap folder, termasuk `agents`, `references` dan `scripts`. Jika skill dengan nama yang sama sudah ada, bandingkan dulu perubahan lokalmu.
+1. [Download the ZIP](https://github.com/radithyaprsj/motion-alpha/archive/refs/heads/main.zip) and extract it.
+2. Copy either or both folders from `skills/` into `.agents/skills/` in your video project. Keep the entire folder, including `agents`, `references`, and `scripts`. If a skill with the same name already exists, review your local changes before replacing it.
+3. Open the project in Codex, attach your footage, and try one of the prompts below.
 
 ```text
-proyek-video/
+video-project/
 └── .agents/
     └── skills/
         ├── motion-papernews/
-        │   └── SKILL.md
+        │   ├── SKILL.md
+        │   ├── agents/
+        │   ├── references/
+        │   └── scripts/
         └── motion-cinematic-documentary/
-            └── SKILL.md
+            ├── SKILL.md
+            ├── agents/
+            ├── references/
+            └── scripts/
 ```
 
-Buka proyek di Codex, lampirkan video sumber, lalu panggil skill yang kamu pilih. Pakai rekaman, musik dan aset yang boleh kamu gunakan. Siapkan FFmpeg dan ffprobe untuk ekspor serta pemeriksaan video. Transkripsi mengikuti alat yang tersedia di lingkungan kerjamu.
+Use footage, music, and artwork you have permission to use. Make FFmpeg and ffprobe available for video export and quality checks. Transcription depends on the tools available in your environment.
 
-## Coba dengan klipmu
+## Try it with your footage
 
-**Paper News** cocok untuk menjelaskan proses, rutinitas atau perubahan angka. Skill ini membandingkan konsep dengan klip terdahulu jika tersedia.
+**Paper News** works well for processes, routines, and changes in numbers. When previous edits are available, the skill compares them to the new concept to avoid repeating the same opening or camera moves.
 
 ```text
-Pakai $motion-papernews untuk edit klip ini jadi video 60 detik.
-Buka dengan masalah yang paling terasa dalam 3 detik pertama.
-Tunjukkan apa yang berubah lewat satu benda dari cerita.
-Pertahankan suara asli dan buat MP4 vertikal serta SRT.
+Use $motion-papernews to turn this recording into a 60-second vertical video.
+Show the main problem in the first three seconds.
+Use one object from the story to show what changes.
+Keep the original voice and export an MP4 and an SRT file.
 ```
 
-**Cinematic Documentary** cocok untuk wawancara, cerita personal atau penjelasan yang mengandalkan ekspresi dan suasana.
+**Cinematic Documentary** works well for interviews, personal stories, and explanations that rely on expression and atmosphere.
 
 ```text
-Pakai $motion-cinematic-documentary untuk edit wawancara ini.
-Tahan ekspresi narator saat dia mengambil keputusan.
-Gunakan B-roll untuk memperlihatkan akibatnya.
-Buat MP4 vertikal, cover JPG dan SRT.
+Use $motion-cinematic-documentary to edit this interview.
+Hold on the speaker’s face as they describe making the decision.
+Cut to B-roll to show what happened next.
+Export a vertical MP4, a JPG cover, and an SRT file.
 ```
 
-Kedua skill memandu Codex menyusun adegan, menyelaraskan gerak dengan suara, dan memeriksa hasil. Untuk membahas konsep dulu, tambahkan “Buat rencana adegan saja” pada prompt.
+Both skills guide Codex through scene planning, motion timing, and export checks. To review the concept before rendering, add “Only create a scene plan” to your prompt.
 
-## Jalankan demo lokal
+## Run the demos locally
 
-Dari direktori utama repo, gunakan Python 3.10 atau lebih baru dengan lingkungan virtual aktif.
+From the repository root, use Python 3.10 or later with an active virtual environment.
 
 ```sh
 python -m pip install -r requirements.txt
 python examples/preview.py
 ```
 
-Perintah ini membuat ulang dua `references/preview.gif` dalam folder skill. Demo memakai Pillow dan NumPy serta font lokal. Tampilan huruf bisa berbeda antarperangkat. Jika font tidak ditemukan, atur kamus `fonts` di [cinematic.py](skills/motion-cinematic-documentary/scripts/cinematic.py) sebelum menjalankan demo. Gunakan jalur absolut untuk font sans tebal (`s`, `h`, `c`), serif miring (`i`) dan monospace (`m`).
+This regenerates `references/preview.gif` in each skill folder. The demos use Pillow, NumPy, and local fonts, so the lettering may vary across devices. If a font is missing, set absolute paths in the `fonts` dictionary in [cinematic.py](skills/motion-cinematic-documentary/scripts/cinematic.py). Use bold sans serif for `s`, `h`, and `c`, italic serif for `i`, and monospace for `m`.
 
-Modul [paper.py](skills/motion-papernews/scripts/paper.py) dan [cinematic.py](skills/motion-cinematic-documentary/scripts/cinematic.py) juga dapat diimpor terpisah untuk menggambar lapisan pada kanvas RGB 1080 × 1920. Contoh pemakaian ada di setiap `SKILL.md`. Pemilihan adegan, pengolahan audio dan perakitan video penuh mengikuti rekaman yang kamu berikan.
+You can also import [paper.py](skills/motion-papernews/scripts/paper.py) and [cinematic.py](skills/motion-cinematic-documentary/scripts/cinematic.py) independently to draw layers on a 1080 × 1920 RGB canvas. Each `SKILL.md` includes a working example. The full edit uses the timing, footage, and audio from your recording.

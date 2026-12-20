@@ -1,75 +1,73 @@
 ---
 name: motion-papernews
-description: Edit klip narator vertikal untuk TikTok, Reels dan Shorts dengan kolase editorial, tipografi cetak dan grafik sesuai narasi. Gunakan saat diminta Paper News, kolase koran bergerak, atau melanjutkan edit dengan gaya ini. Hormati pilihan gaya lain.
+description: Edit narrated vertical videos for TikTok, Reels, and Shorts using editorial collage, print typography, and graphics timed to speech. Use for Paper News, animated newspaper collages, or revisions to an existing edit in this style. Follow any explicit request for a different style.
 ---
 
-# Paper News untuk klip narator
+# Paper News for narrated video
 
-Pertahankan identitas editorial lewat tipografi, tekstur cetak, warna dan kejernihan suara. Rancang ulang pembuka, benda utama, gerak kamera dan penyelesaian untuk setiap narasi. Ikuti arahan spesifik pengguna. Untuk revisi terbatas seperti mengganti musik, pertahankan bagian lain. Untuk permintaan evaluasi atau rencana saja, berhenti pada keluaran yang diminta.
+Keep the typography, print texture, palette, and clear voice consistent. Design a fresh opening, central object, camera movement, and ending for each story. Follow the user's brief. For a limited revision such as a music swap, leave everything else intact. If the user asks only for feedback or a plan, deliver just that.
 
-## Temukan ide visual sebelum merender
+## Find the visual idea before rendering
 
-1. Periksa durasi, orientasi, gestur, posisi wajah dan audio sumber. Transkripsikan dengan waktu per kata. Dengarkan ulang nama, angka, istilah dan bagian yang kurang jelas. Pertahankan gaya bicara asli.
-2. Rumuskan dalam satu kalimat apa yang berubah bagi penonton dari awal sampai akhir. Tandai pertanyaan, tindakan, titik balik, jeda dan jawaban. Pilih objek, ruang atau gestur spesifik dari cerita yang bisa menunjukkan perubahan itu. Bila inti cerita ada di ekspresi, beri wajah waktu untuk bicara.
-3. Bayangkan dua pembuka dengan aksi dan sudut pandang berbeda. Pilih sendiri yang paling cepat menyampaikan inti dengan jujur. Mulai suara narator langsung. Dalam 1–3 detik pertama, buat konflik, pertanyaan atau akibat terbaca bahkan tanpa suara. Headline boleh mengangkat inti dari bagian akhir selama konteksnya utuh. Hindari panel kertas di atas wajah sebagai pembuka otomatis. Pakai kartu video narator hanya jika bingkai itu punya peran dalam cerita.
-4. Tinjau hingga tiga klip Paper News terbaru dengan narasi berbeda di proyek. Gunakan rencana versi final atau cuplikan jika tersedia. Bandingkan aksi pembuka, peran narator, objek utama, jalur kamera, cara berpindah adegan dan penutup. Kalau urutannya masih sama setelah judul dan warna diganti, ubah cara adegan bekerja. Jika riwayat belum ada, uji apakah konsep bisa ditempel begitu saja ke topik lain. Kaitkan ulang bagian generik ke kata atau gestur tertentu.
-5. Untuk produksi klip baru, simpan rencana di `work/<versi>/rencana.md` dalam folder klip atau perbarui rencana yang sudah dipakai untuk versi itu. Catat konsep pembuka, perubahan utama dan nama berkas hasil. Gunakan kolom berikut atau format setara. Sesuaikan catatan dengan hasil akhir agar bisa dibandingkan pada produksi berikutnya.
+1. Check the source duration, orientation, gestures, face position, and audio. Transcribe with word timestamps. Listen again to names, numbers, technical terms, and unclear passages. Preserve the speaker's language and conversational style unless asked to translate.
+2. Write one sentence describing what the viewer understands by the end that they didn't know at the start. Mark questions, actions, turning points, pauses, and answers. Choose a specific object, place, or gesture that can show the change. Give a revealing facial expression time to register.
+3. Imagine two openings with different actions and viewpoints. Choose the one that communicates the idea most quickly and accurately. Start with the speaker's voice. Make the conflict, question, or consequence clear within the first 1–3 seconds, even on mute. A headline may draw on the ending if it preserves the context. Avoid routinely placing a paper panel above the speaker. Frame footage as a card only when the card has a role in the story.
+4. Review up to three recent Paper News clips with different narratives in the current project. Use final scene plans or previews when available. Compare the opening action, speaker's role, main object, camera path, transitions, and ending. If swapping the title and colors would leave the same sequence, rethink the action. Without previous clips, ask whether the concept would fit an unrelated topic unchanged. Anchor generic moments to a specific word or gesture.
+5. For a new production, save a scene plan in `work/<version>/plan.md` inside the clip folder, or update the existing plan for that version. Record the opening concept, main change, and output filename. Use the following fields or their equivalent. Reconcile the plan with the final cut so the next production can reference it.
 
-| Waktu dan ucapan | Yang perlu dipahami | Objek sebelum → sesudah | POV, fokus dan sambungan | Pemicu suara |
+| Time and speech | Viewer takeaway | Object before → after | Viewpoint, focus, and transition | Audio cue |
 |---|---|---|---|---|
-| Frasa asli bertanda waktu | Satu ide | Aksi yang memperlihatkan makna | Apa yang diikuti mata dan ke mana | Kata, jeda atau bunyi aksi |
+| Timestamped phrase | One idea | An action that shows the change | What the eye follows and where it lands | Word, pause, or sound effect |
 
-## Arahkan gerak sesuai makna
+## Direct the motion
 
-- **Ritme dan narator.** Sinkronkan aksi penting ke kata yang mengubah makna. Pakai 2–4 detik sebagai titik cek perhatian, lalu pilih apakah perlu mengubah fokus, memotong atau menahan gambar. Saat argumen berbalik, coba hentikan gerak dan kembali ke tatapan narator. Tentukan porsi wajah dari fungsi tiap adegan. Akhiri saat jawaban terbaca atau emosi selesai.
-- **POV dan sambungan.** Pilih apa yang perlu dilihat penonton. Sudut atas memudahkan perbandingan, sudut sejajar menunjukkan tinggi atau hambatan, detail dekat mengungkap penyebab. Pindah saat ada informasi baru. Sambungkan arah gestur, garis, bentuk atau gerak benda antargambar. Tahan kamera bila objek sudah cukup menjelaskan.
-- **Aset dan lapisan.** Gunakan potongan foto, benda, koran, tinta, grafik atau B-roll yang sesuai situasi. Beri kertas fungsi seperti mencatat, menyembunyikan atau memperlihatkan perubahan. Hindari susunan strip yang sama untuk setiap daftar. Saat kamera bergerak, biarkan benda dekat melintas lebih cepat dan latar bergeser sedikit. Jaga mata, mulut, angka dan teks penting tetap terlihat.
-- **Hover dan bobot.** Angkat objek karena dipilih, ditarik atau disentuh. Pindahkan fokus ke satu aksi dominan. Saat terangkat, perlebar dan lembutkan bayangan. Saat mendarat, rapatkan bayangan dan diamkan objek agar terbaca. Untuk kertas ringan di 1080p, coba angkat 20–35 px, miringkan 3–6° dan turunkan dalam 0,2–0,35 detik. Sesuaikan dengan material, titik tumpu dan gaya gerak. Hindari semua aset melayang serempak.
-- **Grafik dan bukti.** Gunakan grafik saat hubungan antarangka memang penting. Pertahankan satuan, skala dan titik awal yang sebanding. Sinkronkan perubahan dengan angka yang diucapkan. Untuk gagasan kualitatif, perlihatkan perubahan kondisi. Tandai contoh tambahan sebagai “Contoh” atau “Ilustrasi”. Pisahkan ilustrasi AI dari bukti asli. Jangan mengarang angka, kutipan, sumber atau klaim hasil.
+- **Pacing and speaker.** Time the key action to the word that changes the meaning. Every 2–4 seconds, consider shifting focus, cutting, or holding the shot. At a turning point, try stopping the graphics and returning to the speaker's gaze. Let the purpose of each scene determine face time. End when the answer is clear or the emotion has landed.
+- **Viewpoint and continuity.** An overhead angle helps viewers compare objects. A level view shows height or an obstruction. A close-up can reveal the cause. Move when there is something new to see. Match a gesture, line, shape, or direction of travel across cuts. Keep the camera still when the object already tells the story.
+- **Assets and depth.** Choose relevant photo cutouts, objects, newspaper clippings, ink, charts, or B-roll. Give paper a purpose, such as recording, concealing, or revealing a change. Vary how lists appear. When moving the camera, let foreground objects pass faster than the background. Keep eyes, mouths, numbers, and essential text visible.
+- **Lift and weight.** Lift an object when someone selects, pulls, or touches it. Give one action visual priority. Widen and soften the shadow as the object rises. Tighten it on landing, then hold still for reading. For light paper at 1080p, try a 20–35 px lift, a 3–6° tilt, and a 0.2–0.35 second descent. Adjust for material, pivot, and force. Avoid making every object float at once.
+- **Charts and evidence.** Use a chart when the relationship between numbers matters. Keep units, scale, and baselines comparable. Animate each change as the speaker says the number. Show qualitative changes through visible changes in state. Label added examples as “Example” or “Illustration” in the video's language. Distinguish AI illustrations from original evidence. Never invent numbers, quotes, sources, or outcomes.
 
-## Pelajaran dari Kartu Jam Kerja V2
+## Case study · The time card
 
-Di klip kerja repetitif, kamera mundur dari wajah karena kartu jam kerja memperkenalkan topik waktu. Kata “besok” mengulang lembar identik untuk menunjukkan rutinitas. Sebaliknya, tiga tahap peningkatan mengubah satu laporan yang sama. Delapan kotak melipat menjadi empat lalu dua dengan lebar satuan tetap. Pertanyaan awal terjawab secara visual.
+In a story about repetitive work, the camera pulled back from the speaker to reveal a time card. Each “tomorrow” brought back an identical worksheet to show repetition. Three stages of improvement then transformed a single report. Eight blocks folded down to four and then two, keeping the width of each unit fixed. That visual answered the opening question.
 
-Ambil hubungan antara ucapan dan aksi dari contoh itu. Untuk cerita tentang salah dengar, misalnya, satu kata pada catatan bisa terkoreksi saat rekaman diputar ulang. Untuk cerita tentang antrean, lihat dari belakang orang terakhir, lalu pindah ke samping untuk mengungkap loket yang tersendat. Pilih aksi yang didukung rekaman. Hindari mengulang rangkaian kartu, meja, kaca pembesar dan stopwatch V2 hanya karena asetnya tersedia.
+Carry the connection between speech and action into new stories. In a story about mishearing someone, a word in a note could change as the recording plays back. For a story about a queue, start behind the last person and move sideways to reveal the bottleneck. Choose actions the recording supports. Avoid reusing the time card, desk, magnifier, and stopwatch sequence simply because those assets are available.
 
-## Identitas visual dan subtitle
+## Visual identity and subtitles
 
-- Lihat [studi gerak antrean tanpa audio](references/preview.gif) untuk mengamati kedalaman, ritme dan perubahan fokus. Rancang komposisi baru untuk sumber pengguna. Jaga kesan serius, tenang dan elegan. Hindari engraving.
-- Dasar hitam tinta #11192A dan kertas #F5EDDA. Merah #D9362E untuk penekanan, emas #FFC534 untuk fokus. Variasikan bab dengan biru #174CC2, hijau #006250, mint #8DE3C1 atau oranye #FD673D. Batasi satu atau dua aksen dominan per adegan.
-- Pakai headline serif besar, putih di bidang gelap atau tinta di kertas. Sorot kata penting dengan kuning atau garis merah. Pisahkan judul singkat dari transkrip.
-- Subtitle karaoke maksimal dua baris pendek. Ubah warna kata aktif sesuai suara, jaga posisi frasa tetap stabil. Gunakan alas gelap bila perlu. Di kanvas 1080 × 1920, mulai sekitar y=1475 dan sisakan ruang untuk tombol kanan serta deskripsi aplikasi. Cek di ukuran ponsel.
+- Study the [silent ticket animation](references/preview.gif) for depth, pacing, and shifts in focus. Compose a new scene for the user's footage. Keep the editorial tone calm and precise. Avoid engraving effects.
+- Start with ink #11192A and paper #F5EDDA. Use red #D9362E for emphasis and gold #FFC534 for focus. Vary chapters with blue #174CC2, green #006250, mint #8DE3C1, or orange #FD673D. Limit each scene to one or two dominant accents.
+- Use large serif headlines in white on dark backgrounds or ink on paper. Highlight a key word in yellow or underline it in red. Keep the headline short and distinct from the transcript.
+- Use at most two short subtitle lines. Highlight the active word in sync with speech while holding the phrase in place. Add a dark backing if needed. On a 1080 × 1920 canvas, start near y=1475. Leave room for controls on the right and descriptions below. Check at phone size.
 
-## Pemeriksaan sebelum ekspor
+## Review before export
 
-- Tinjau urutan adegan berdampingan. Jika beberapa ide berbeda memakai susunan dan gerak masuk yang sama, ubah aksi atau sudut pandangnya. Pertahankan pengulangan yang sengaja menunjukkan rutinitas, perbandingan atau kembalinya gagasan awal.
-- Pratinjau pembuka, perpindahan terpenting dan penutup pada ukuran ponsel tanpa suara. Pastikan ide awal, perubahan dan hasilnya bisa dikenali. Jika efek kertas lebih menonjol daripada pesan, sederhanakan. Periksa potongan foto, tepi bingkai, bayangan saat mendarat, benturan teks dan ruang antarmuka.
-- Putar dengan suara. Periksa sinkronisasi kata, gestur, angka, subtitle dan sambungan musik. Cocokkan bunyi dengan benda yang bergerak. Manfaatkan hening atau turunkan musik saat narasi berbalik. Perbaiki masalah sebelum render penuh tanpa menunggu persetujuan pratinjau kecuali diminta.
+- Compare scenes side by side. If different ideas use the same layout and entrance, change the action or viewpoint. Keep deliberate repetition that shows routine, supports a comparison, or recalls the opening.
+- Preview the opening, key transition, and ending at phone size on mute. The setup, change, and result should be recognizable. Simplify any paper effect that draws attention away from the idea. Check cutout edges, framing, contact shadows, text collisions, and space for controls.
+- Play with sound. Check speech, gestures, numbers, subtitle timing, and music edits. Match sound effects to physical actions. Try silence or lower the music when the argument turns. Fix issues before the full render. Wait for preview approval only if requested.
 
-## Audio dan hasil
+## Audio and delivery
 
-- Jaga suara narator paling jelas. Tambahkan bunyi kertas, spidol atau stempel secukupnya pada aksi penting. Gunakan musik orkestra tipis bila tersedia dan sesuai arahan. Turunkan saat narator berbicara. Mulai sekitar 14–18 dB di bawah suara lalu cek dengan telinga.
-- Gunakan musik yang disediakan atau diizinkan untuk proyek. Bila musik yang diminta belum tersedia, pertahankan versi suara bersih dan sampaikan keterbatasannya.
-- Untuk permintaan edit, render MP4 vertikal 1080 × 1920 H.264, audio AAC 48 kHz dan simpan SRT terpisah. Ikuti durasi narasi kecuali diminta memangkas. Simpan versi baru tanpa menimpa sumber. Untuk revisi musik saja, pakai master suara bersih dan salin stream video.
-- Dekode hasil akhir sampai selesai. Periksa durasi, sinkronisasi audio dan video serta kecocokan SRT. Berikan tautan MP4. Bila diminta caption, tulis hook, inti pesan, pertanyaan dan tagar relevan dalam gaya tutur klip.
+- Keep the voice clear. Use paper, marker, or stamp sounds sparingly. If appropriate, start with a quiet orchestral bed about 14–18 dB below the voice. Duck the music under speech and check by ear.
+- Use music provided or authorized for the project. If the requested track is unavailable, keep a clean voice master and mention the limitation.
+- For a full edit, export a 1080 × 1920 H.264 MP4 with 48 kHz AAC audio and a separate SRT file. Keep the full narration unless asked to trim it. Save a new version without overwriting the source. For music-only revisions, use the clean voice master and copy the video stream.
+- Decode the entire export. Check duration, audio sync, and SRT timing. Link the MP4. If asked for a social caption, write a hook, main point, question, and relevant hashtags in the speaker's voice. Follow the requested tone and hashtag conventions. Keep hashtags out of subtitles.
 
-Ikuti gaya bahasa dan tagar yang diminta untuk unggahan. Jangan masukkan tagar ke subtitle.
+## Optional Python helper
 
-## Alat bantu opsional
-
-[paper.py](scripts/paper.py) menyediakan tepi kertas dan bayangan yang berubah mengikuti ketinggian objek. Gunakan Python dengan Pillow dan NumPy. Tambahkan folder scripts skill ini ke jalur impor. Buat objek sekali, lalu ubah posisi dan ketinggiannya berdasarkan ucapan. Satuan posisi dan ketinggian dalam piksel, rotasi dalam derajat.
+[paper.py](scripts/paper.py) creates textured edges and shadows that respond to the height of an object. Use Pillow and NumPy. Add this skill's `scripts` directory to your Python import path. Create the object once, then animate its position and height to the narration. Position and lift are in pixels. Rotation is in degrees.
 
 ```python
-from PIL import Image, ImageDraw
+from PIL import ImageDraw
 import paper
 
 card = paper.sheet((760, 420), seed=4)
 ImageDraw.Draw(card).line((60, 130, 700, 130), fill="#11192A", width=6)
 
 def draw(frame, t):
-    # t dalam detik sejak tangan melepas kartu. frame adalah kanvas RGB.
+    # t is the time in seconds since release. The frame is an RGB canvas.
     lift = 32 * (1 - min(1, max(0, t / 0.28))) ** 2
     paper.place(frame, card, (540, 860 - lift), angle=-lift / 8, lift=lift)
 ```
 
-Susun sendiri isi, timeline dan ekspor dari rekaman. Contoh ini hanya menggambar satu lapisan.
+This example draws one layer. Build the timeline, content, and export around the source recording.

@@ -32,12 +32,12 @@ def ticket(index):
     draw = ImageDraw.Draw(image)
     draw.rectangle((36, 34, 235, 299), fill=INK)
     text(image, f"0{index + 1}", "c", 134, (135, 149), MILK, 162)
-    text(image, "LOKET", "m", 38, (135, 253), GOLD, 169)
+    text(image, "BOOTH", "m", 38, (135, 253), GOLD, 169)
     for y in range(30, 320, 24):
         draw.line((267, y, 267, y + 12), fill=INK, width=3)
     for y in (0, 335):
         draw.ellipse((240, y - 27, 294, y + 27), fill=(0, 0, 0, 0))
-    text(image, "KARCIS  /  ANTREAN", "m", 37, (558, 75), INK, 496)
+    text(image, "QUEUE  /  TICKET", "m", 37, (558, 75), INK, 496)
     draw.line((305, 112, 805, 112), fill=INK, width=3)
     rng = np.random.default_rng(100 + index)
     x = 307
@@ -53,7 +53,7 @@ def stamp(opened):
     image = paper.sheet((494, 153), bg)
     color = INK if opened else MILK
     ImageDraw.Draw(image).rectangle((14, 13, 478, 137), outline=color, width=4)
-    text(image, "BUKA" if opened else "TUTUP", "h", 92, (246, 77), color, 410)
+    text(image, "OPEN" if opened else "CLOSED", "h", 92, (246, 77), color, 410)
     return image
 
 
@@ -66,13 +66,13 @@ def editorial():
         draw.line((0, y, 1080, y), fill=(255, 255, 231, 20), width=2)
     draw.ellipse((-270, 990, 830, 2090), fill="#E65332")
     draw.line((95, 165, 985, 165), fill=MILK, width=3)
-    text(background, "KABAR KOTA   /   EDISI 01", "m", 42, (540, 108), MILK, 865)
+    text(background, "CITY NEWS   /   ISSUE 01", "m", 42, (540, 108), MILK, 865)
     tickets = [ticket(i) for i in range(3)]
     stamps = [stamp(False), stamp(True), stamp(False)]
     for t in times():
         frame = background.copy()
         change = c.sm((t - 1.64) / 0.38) * (1 - c.sm((t - 4.15) / 0.48))
-        first, second = ("Tiga loket,", "masih antre?") if change < 0.5 else ("Cuma satu", "yang buka.")
+        first, second = ("Three booths.", "Why the wait?") if change < 0.5 else ("Only one", "is open.")
         y = 318 - 48 * math.sin(change * math.pi)
         text(frame, first, "i", 163, (540, y), MILK, 910)
         text(frame, second, "h", 151, (540, y + 178), GOLD, 933)
@@ -132,13 +132,13 @@ def documentary():
                 draw.line((x - 130, y, x + 130, y), fill="#41687F", width=2)
             if shut > 0.82:
                 draw.rounded_rectangle((x - 102, 1026, x + 102, 1101), radius=9, fill="#AD2634")
-                c.say(frame, "TUTUP", x, 1064, 49, "s", c.white, shine=0)
+                c.say(frame, "CLOSED", x, 1064, 44, "s", c.white, mw=178, shine=0)
             elif i == 1 and t < 4.1:
-                c.rise(frame, "BUKA", x, 1066, 61, "s", t - 2.21, c.white)
+                c.rise(frame, "OPEN", x, 1066, 61, "s", t - 2.21, c.white)
             c.put(frame, c.halo(180, 970, color), x, 1340, 0.22)
         frame = c.fit(frame, *SIZE, 1 + 0.112 * zoom)
         transition = c.sm((t - 1.7) / 0.42) * (1 - c.sm((t - 4.1) / 0.52))
-        title, focus = ("Tiga loket,", "masih antre?") if transition < 0.5 else ("Cuma satu", "yang buka.")
+        title, focus = ("Three booths.", "Why the wait?") if transition < 0.5 else ("Only one", "is open.")
         fade = abs(2 * transition - 1)
         c.say(frame, title, 540, 306 + 44 * (1 - fade), 123, "s", a=fade)
         c.say(frame, focus, 540, 476, 166, "i", c.blue, a=fade)

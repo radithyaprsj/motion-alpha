@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="286" viewBox="0 0 1280 286" role="img" aria-labelledby="title desc">
   <title id="title">Motion Alpha</title>
-  <desc id="desc">Dua lembar berlipat mengalir di atas latar berwarna gading.</desc>
+  <desc id="desc">Two folded sheets flow across an ivory background.</desc>
   <defs>
     <linearGradient id="wash" x1="0" y1="1" x2="1" y2="0">
       <stop stop-color="#f8f5ec"/>
