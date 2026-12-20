@@ -1,0 +1,4 @@
+interface:
+  display_name: "Motion Alpha · Cinematic Documentary"
+  short_description: "Dokumenter vertikal dengan tipografi dan cahaya sinematik"
+  default_prompt: "Pakai $motion-cinematic-documentary untuk mengedit rekaman ini menjadi dokumenter vertikal dengan MP4, cover dan SRT."

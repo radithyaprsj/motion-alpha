@@ -1,0 +1,4 @@
+interface:
+  display_name: "Motion Alpha · Paper News"
+  short_description: "Kolase editorial dan grafik mengikuti suara narator"
+  default_prompt: "Pakai $motion-papernews untuk mengedit rekaman ini menjadi klip vertikal dengan gerak sesuai narasi, MP4 dan SRT."

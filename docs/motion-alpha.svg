@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="286" viewBox="0 0 1280 286" role="img" aria-labelledby="title desc">
+  <title id="title">Motion Alpha</title>
+  <desc id="desc">Dua lembar berlipat mengalir di atas latar berwarna gading.</desc>
+  <defs>
+    <linearGradient id="wash" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#f8f5ec"/>
+      <stop offset="1" stop-color="#e6ede4"/>
+    </linearGradient>
+    <path id="wave" d="M590 311 C 844 285 804 69 1015 110 S 1223 277 1385 -23"/>
+    <g id="lines" fill="none" stroke="#26645d" stroke-width="1.3">
+      <use href="#wave"/>
+      <use href="#wave" y="9"/>
+      <use href="#wave" y="18"/>
+      <use href="#wave" y="27"/>
+      <use href="#wave" y="36"/>
+    </g>
+  </defs>
+  <rect width="1280" height="286" fill="url(#wash)"/>
+  <circle cx="1050" cy="108" r="73" fill="#d4aa6d"/>
+  <path d="M615 304 C 830 296 812 130 1020 143 S 1219 224 1320 117 L 1320 304Z" fill="#aec7b8"/>
+  <path d="M743 296 C 928 266 985 196 1107 209 S 1215 192 1320 111 L 1320 300Z" fill="#416d65"/>
+  <g opacity=".73">
+    <use href="#lines" y="-81"/>
+    <use href="#lines" y="-36"/>
+    <use href="#lines" y="9"/>
+    <use href="#lines" y="54"/>
+  </g>
+  <g fill="#163e39">
+    <text x="72" y="159" font-family="Georgia, 'Times New Roman', serif" font-size="102" letter-spacing="-4">Motion <tspan font-style="italic">Alpha</tspan></text>
+    <text x="81" y="216" font-size="18" font-family="monospace" letter-spacing="5">MOTION DESIGN  /  CODEX SKILLS</text>
+  </g>
+</svg>

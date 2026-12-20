@@ -1,0 +1,26 @@
+# Development
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local productions, footage and transcripts
+.agents/
+work/
+renders/
+footage/
+*.mp4
+*.mkv
+*.mov
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.srt
+*.vtt
+*.zip
